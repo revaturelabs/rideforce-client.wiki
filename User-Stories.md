@@ -1,0 +1,3 @@
+User Stories for the fronted portion of the RideShare application:
+
+* User Story 1: ...
