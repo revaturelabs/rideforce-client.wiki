@@ -15,5 +15,7 @@ The members of our team are:
 * Tiffannie Mac Donald
 
 ## Scheduling and Process
+* [User Stories](https://github.com/revaturelabs/rideshare-client/wiki/User-Stories)
+* [Storyboarding](https://github.com/revaturelabs/rideshare-client/wiki/Storyboarding)
 
 ## Resources 
