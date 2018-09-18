@@ -4,7 +4,7 @@ User Stories for the fronted portion of the RideShare application:
 * User can login 
 * Manager can login
 * As a manager:
-* * generate token that expires after allotted time period
+ * generate token that expires after allotted time period
 * * able to enter in batch info (time period, type, etc)
 * * able to register multiple accounts at a time.
 * Users can register as driver, passenger, or both
