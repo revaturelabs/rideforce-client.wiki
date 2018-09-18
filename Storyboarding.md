@@ -1,1 +1,1 @@
-![Initial Mockups](https://imgur.com/91Eedzm)
+![Imgur](https://imgur.com/91Eedzm.jpg)
