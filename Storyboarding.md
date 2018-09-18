@@ -4,4 +4,6 @@
 
 ![Imgur](https://i.imgur.com/9BsgDTg.jpg)
 
-Created Dev branch.
+Created Dev branch. Arthur/Zack . 18Sep
+
+User Stories. Darius/Tiffany . 18Sep
