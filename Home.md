@@ -1,7 +1,9 @@
-Welcome to the rideshare-client wiki!
+# Welcome to the rideshare-client wiki!
+
+### Revature Project 3 - RideShare 
 
 Here, the development of the front-end portion of the RideShare application will be documented.
-
+***
 The members of our team are:
 
 * Zachary Ritchie - Team Lead
@@ -11,3 +13,7 @@ The members of our team are:
 * Giles Farrington
 * Darius Moomivand
 * Tiffannie Mac Donald
+
+## Scheduling and Process
+
+## Resources 
