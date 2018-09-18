@@ -1,6 +1,6 @@
 Welcome to the rideshare-client wiki!
 
-Here, is the development the front-end portion of the RideShare application.
+Here, the development of the front-end portion of the RideShare application will be documented.
 
 The members of our team are:
 
