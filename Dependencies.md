@@ -1,4 +1,4 @@
-Don't forget to use npm install for another other issues of missing dependencies.
+Don't forget to use npm install for any issues related to missing dependencies.
 
 * AWS bucket uploads
 --> npm install aws-sdk
