@@ -1,12 +1,15 @@
 # Table of content
-> * [Teams](https://github.com/revaturelabs/rideshare-client/wiki/_new?wiki%5Bname%5D=_Sidebar#front-end-teams)
-> * [Overview](https://github.com/revaturelabs/rideshare-client/wiki/_new?wiki%5Bname%5D=_Sidebar#overview)
-> * [Issues Solved](https://github.com/revaturelabs/rideshare-client/wiki/_new?wiki%5Bname%5D=_Sidebar#issues-solved)
-> * [Other Fixes](https://github.com/revaturelabs/rideshare-client/wiki/_new?wiki%5Bname%5D=_Sidebar#other-fixes)
-> * [Further Implementation](https://github.com/revaturelabs/rideshare-client/wiki/_new?wiki%5Bname%5D=_Sidebar#further-implementations)
->> * [Best Practices](https://github.com/revaturelabs/rideshare-client/wiki/_new?wiki%5Bname%5D=_Sidebar#best-practices-for-future-iteration)
+##### Table of Contents  
+* > [Teams](#teams)  
+* > [Overview](#overview) 
+* > [Issues solved](#issues)
+* > [Other fixes](#otherFixes)  
+* > [Further implementation](#furtherImplementation)  
+* > [Best practices](#bestPractice)  
 
-# Front-end teams
+<a name="teams"/>
+
+# Front-end Teams
 <table>
 <tr><th>PWA conversion, Auth0  </th><th>Bug fixes </th></tr>
 <tr>
@@ -32,11 +35,14 @@
 </td>
 </table>
 
+<a name="overview" />
 
 # Overview 
 179 Commits with 86 Files changed
 
-# Issues solved 
+<a name="issues"/>
+
+# Issues Solved 
 - 1 = success, 0 = not yet
 
 | Description  | Status |  
@@ -55,7 +61,9 @@
 | #252 No need for favorite locations |  1 |
 | #257 Show indication of Driver cards loading  | 1  |
 
-# Other fixes
+<a name="otherFixes"/>
+
+# Other Fixes
 Pull request [#276](https://github.com/revaturelabs/rideshare-client/pull/276)
 
 | Description  |    
@@ -72,8 +80,11 @@ Pull request [#276](https://github.com/revaturelabs/rideshare-client/pull/276)
 | other syntactical fixes |   
 
 
+<a name="furtherImplementation"/>
 
-# Further implementations
+# Further Implementations
+
+<a name="bestPractice"/>
 
 # Best Practices for Future Iteration
 
