@@ -1,6 +1,4 @@
-# Welcome to the rideshare-client wiki!
-
-# Revature Project 3 - RideShare 
+#Rideshare Client Wiki
 
 Here, the development of the front-end portion of the RideShare application will be documented.
 ***
