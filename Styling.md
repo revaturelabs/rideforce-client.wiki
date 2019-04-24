@@ -1,21 +1,21 @@
 ## Revature Fonts:
 * `@font-face {`  
-`font-family: 'Futura-Std-Medium';`  
-`src: url('fonts/Futura-Std-Medium.otf') format('opentype');`  
+&nbsp;&nbsp;`font-family: 'Futura-Std-Medium';`  
+&nbsp;&nbsp;`src: url('fonts/Futura-Std-Medium.otf') format('opentype');`  
 `}`  
 
 Copy the same for 'Futura-Std-Book', 'Futura-Std-Heavy', 'Futura-Std_Bold'.  
 
-`body {  `
-`	font-family: 'Futura-Std-Book'; ` 
+* `body {`  
+&nbsp;&nbsp;`font-family: 'Futura-Std-Book'; ` 
 `}  `
 
 `th {  `
-`	font-family: 'Futura-Std-Bold'; ` 
+`&nbsp;&nbsp;font-family: 'Futura-Std-Bold'; ` 
 `}  `
 
 `li {  `
-`	font-family: 'Futura-Std-Heavy';  `
+`&nbsp;&nbsp;font-family: 'Futura-Std-Heavy';  `
 `}`  
 
 ## Revature Colors
