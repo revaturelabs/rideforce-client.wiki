@@ -5,7 +5,7 @@
 Here, the development of the front-end portion of the RideShare application will be documented.
 ***
 
-##Cognito Authentication
+## Cognito Authentication
 
 ## Scheduling and Process
 * [User Stories](https://github.com/revaturelabs/rideshare-client/issues)
