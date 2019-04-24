@@ -1,4 +1,4 @@
-#Rideshare Client Wiki
+
 
 Here, the development of the front-end portion of the RideShare application will be documented.
 ***
@@ -14,7 +14,5 @@ AWS Cognito is utilized within Rideshare Client's Authentication Service to auth
 * If credentials do not exist, appropriate error messages are displayed.
 
 
-## Scheduling and Process
-* [User Stories](https://github.com/revaturelabs/rideshare-client/issues)
-
 ## Resources 
+* [AWS Cognito](https://aws.amazon.com/cognito/)
