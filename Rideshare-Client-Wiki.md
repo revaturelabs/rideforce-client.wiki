@@ -1,11 +1,10 @@
 
-
-Here, the development of the front-end portion of the RideShare application will be documented.
-***
-
 ## Cognito Authentication
-AWS Cognito is utilized within Rideshare Client's Authentication Service to authenticate existing users within the Cognito User Pool.
+AWS Cognito is utilized within Rideshare Client's Authentication Service to authenticate existing users within the Cognito User Pool. 
+
 Upon registration with valid credentials, user details (including password) are passed to server-side, where username and password is registered within the Cognito User Pool, and all registered details except password are stored in the relevant database table.
+
+***
 
 ### Implementation Details
 * auth.service.ts is the core Authentication Service communicating with AWS Cognito and persisting logged in user.
