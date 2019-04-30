@@ -1,3 +1,3 @@
 Welcome to the rideshare-client wiki!
 
-Options for log in, account creation, view users, navigation.
+This is the apps home page of the app. Entry point for account creation, viewing users, and logging in. 
