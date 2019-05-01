@@ -8,7 +8,6 @@ To browse potential drivers, once logged in click "Browse" on the navigation bar
 
 Once a driver is "liked or "disliked", the next driver is immediately shown and the process repeats. The order of drivers is determined by distance, so closer drivers will appear first on your browse page. You can view all of the potential drivers that you have "liked" by viewing your "liked list" Within this "liked list" you can once again view your "liked" drivers profiles. Within their profile is their contact information, so simply reach out to them with whichever messaging service they have listed and hopefully it's a good match!
 
-
 # Map Component
 To view nearby addresses of current drivers and passengers, login and click "Map" on the navigation bar. After clicking "Map", you will now see a map focused on your location and pins within the map showing nearby driver's and passenger's addresses. If you wish to see the profile page of a driver/passenger, simply click on the pin you wish to view.
 
